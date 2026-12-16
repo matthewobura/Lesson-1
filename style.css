@@ -1,0 +1,41 @@
+/*Mobile  -> 576px
+Tablet  -> 768px
+Laptop  -> 992px
+Desktop -> 1200px */
+:root{
+--mob : #3cdbff;
+--tab : #ff99c4;
+--laptop : #845400;
+--desktop : #ffea00;              
+}
+*{margin: 0;
+ padding: 0;}
+ body{background-color: #3c00ff;
+ font-family: Arial, sans-serif;
+ color: #ff006a;}
+ .container {
+ display: grid;
+ place-items: center;
+ height : 100vh;
+ }
+ @media screen and (min-width: 576px){
+  body{
+   background-color: var(--mob);
+  }
+ }
+  @media screen and (min-width: 768px){
+  body{
+   background-color: var(--tab);
+  }
+ }
+
+  @media screen and (min-width: 992px){
+  body{
+   background-color: var(--laptop);
+  }
+ }
+  @media screen and (min-width: 1200px){
+  body{
+   background-color: var(--desktop);
+  }
+ }
